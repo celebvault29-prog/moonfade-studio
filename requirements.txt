@@ -1,0 +1,5 @@
+streamlit==1.42.2
+requests>=2.31,<3
+Pillow>=10.0,<12
+mutagen>=1.47,<2
+imageio-ffmpeg>=0.5,<1
